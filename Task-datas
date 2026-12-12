@@ -1,0 +1,28 @@
+PRAGMA journal_mode = WAL;
+
+CREATE TABLE students_wal (
+    id INTEGER PRIMARY KEY,
+    name TEXT,
+    department TEXT,
+    marks INTEGER
+);
+
+INSERT INTO students_wal VALUES
+(1, 'Arun', 'CSE', 90),
+(2, 'Priya', 'ECE', 85),
+(3, 'Karthik', 'IT', 95),
+(4, 'Divya', 'CSE', 88),
+(5, 'Sanjay', 'ECE', 76),
+(6, 'Meena', 'IT', 92),
+(7, 'Ravi', 'CSE', 80),
+(8, 'Nithya', 'ECE', 89);
+
+UPDATE students_wal
+SET marks = 98
+WHERE id = 3;
+
+DELETE FROM students_wal
+WHERE id = 5;
+
+INSERT INTO students_wal VALUES
+(9, 'Keerthana', 'CSE', 94);
