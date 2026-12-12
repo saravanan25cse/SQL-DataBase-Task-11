@@ -1,0 +1,11 @@
+PRAGMA journal_mode;
+
+PRAGMA wal_checkpoint(FULL);
+
+PRAGMA integrity_check;
+
+SELECT COUNT(*) AS total_students
+FROM students_wal;
+
+SELECT * FROM students_wal
+ORDER BY id;
